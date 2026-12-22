@@ -1,0 +1,29 @@
+name: metrics
+
+on:
+  schedule:
+    - cron: "0 7 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    env:
+      METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+    steps:
+      - name: Sem METRICS_TOKEN, nada a fazer
+        if: env.METRICS_TOKEN == ''
+        run: echo "Crie o secret METRICS_TOKEN para gerar o calendário."
+
+      - uses: lowlighter/metrics@latest
+        if: env.METRICS_TOKEN != ''
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: assets/metrics-calendario.svg
+          base: ""
+          config_timezone: America/Sao_Paulo
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year

@@ -1,0 +1,37 @@
+name: diario
+
+on:
+  schedule:
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  diario:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Atualizar última expedição
+        env:
+          GH_TOKEN: ${{ github.token }}
+          USUARIO: ${{ github.repository_owner }}
+        run: |
+          ULTIMA=$(gh api graphql \
+            -f query='query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}' \
+            -f u="$USUARIO" \
+            --jq '[.data.user.contributionsCollection.contributionCalendar.weeks[].contributionDays[] | select(.contributionCount > 0) | .date] | last')
+          if [ -z "$ULTIMA" ] || [ "$ULTIMA" = "null" ]; then exit 0; fi
+          PT=$(date -d "$ULTIMA" +%d/%m/%Y)
+          sed -i -E "s#(<!--DIARIO:START-->).*(<!--DIARIO:END-->)#\1última expedição: ${PT}\2#" README.md
+          sed -i -E "s#(<!--DIARIO:START-->).*(<!--DIARIO:END-->)#\1last expedition: ${ULTIMA}\2#" README.en.md
+
+      - name: Commit
+        run: |
+          if git diff --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "chore: atualizar diário de bordo"
+          git push
