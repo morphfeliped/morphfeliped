@@ -55,4 +55,4 @@ METRICS -->
 
 🌐 [morph-bot.com](https://morph-bot.com)
 
-<sub><!--DIARIO:START-->last expedition: —<!--DIARIO:END--></sub>
+<sub><!--DIARIO:START-->last expedition: 2026-12-22<!--DIARIO:END--></sub>
