@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 308" width="560" height="308" role="img" aria-label="INVENTÁRIO — principal: Next.js, TypeScript, PostgreSQL; equipamento: React, n8n, WhatsApp API, Tailwind; ferramentas: Docker, GitHub Actions, agentes de IA">
+<title>INVENTÁRIO — principal: Next.js, TypeScript, PostgreSQL; equipamento: React, n8n, WhatsApp API, Tailwind; ferramentas: Docker, GitHub Actions, agentes de IA</title>
+<style>
+text{font-family:ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace}
+.glow{animation:glow 3s ease-in-out infinite}
+@keyframes glow{0%,100%{stroke-opacity:.35}50%{stroke-opacity:1}}
+</style>
+<rect width="560" height="308" rx="10" fill="#f4f1e8" stroke="#c9c0a6"/>
+<text x="16" y="24" font-size="15" font-weight="700" fill="#2b2f27" letter-spacing="2">INVENTÁRIO</text>
+<text x="544" y="24" font-size="13" text-anchor="end" fill="#6b6a5c">10/12</text>
+<text x="16" y="50" font-size="14" font-weight="700" fill="#2f6b16">◆ PRINCIPAL</text>
+<g>
+<rect x="16" y="60" width="124.5" height="56" rx="6" fill="#faf8f2" stroke="#c9c0a6"/>
+<rect class="glow" style="animation-delay:0.0s" x="16" y="60" width="124.5" height="56" rx="6" fill="none" stroke="#2f6b16" stroke-width="2"/>
+<text x="132.5" y="75" font-size="10" text-anchor="end" fill="#2f6b16">◆</text>
+<text x="78.25" y="94" font-size="15" text-anchor="middle" fill="#2b2f27" font-weight="600">Next.js</text>
+</g>
+<g>
+<rect x="150.5" y="60" width="124.5" height="56" rx="6" fill="#faf8f2" stroke="#c9c0a6"/>
+<rect class="glow" style="animation-delay:0.4s" x="150.5" y="60" width="124.5" height="56" rx="6" fill="none" stroke="#2f6b16" stroke-width="2"/>
+<text x="267" y="75" font-size="10" text-anchor="end" fill="#2f6b16">◆</text>
+<text x="212.75" y="94" font-size="15" text-anchor="middle" fill="#2b2f27" font-weight="600">TypeScript</text>
+</g>
+<g>
+<rect x="285" y="60" width="124.5" height="56" rx="6" fill="#faf8f2" stroke="#c9c0a6"/>
+<rect class="glow" style="animation-delay:0.8s" x="285" y="60" width="124.5" height="56" rx="6" fill="none" stroke="#2f6b16" stroke-width="2"/>
+<text x="401.5" y="75" font-size="10" text-anchor="end" fill="#2f6b16">◆</text>
+<text x="347.25" y="94" font-size="15" text-anchor="middle" fill="#2b2f27" font-weight="600">PostgreSQL</text>
+</g>
+<rect x="419.5" y="60" width="124.5" height="56" rx="6" fill="none" stroke="#c9c0a6" stroke-dasharray="4 4"/>
+<text x="16" y="138" font-size="14" font-weight="700" fill="#8a5a00">▲ EQUIPAMENTO</text>
+<g>
+<rect x="16" y="148" width="124.5" height="56" rx="6" fill="#faf8f2" stroke="#c9c0a6"/>
+<rect x="16" y="148" width="124.5" height="56" rx="6" fill="none" stroke="#8a5a00" stroke-width="2"/>
+<text x="132.5" y="163" font-size="10" text-anchor="end" fill="#8a5a00">▲</text>
+<text x="78.25" y="182" font-size="15" text-anchor="middle" fill="#2b2f27" font-weight="600">React</text>
+</g>
+<g>
+<rect x="150.5" y="148" width="124.5" height="56" rx="6" fill="#faf8f2" stroke="#c9c0a6"/>
+<rect x="150.5" y="148" width="124.5" height="56" rx="6" fill="none" stroke="#8a5a00" stroke-width="2"/>
+<text x="267" y="163" font-size="10" text-anchor="end" fill="#8a5a00">▲</text>
+<text x="212.75" y="182" font-size="15" text-anchor="middle" fill="#2b2f27" font-weight="600">n8n</text>
+</g>
+<g>
+<rect x="285" y="148" width="124.5" height="56" rx="6" fill="#faf8f2" stroke="#c9c0a6"/>
+<rect x="285" y="148" width="124.5" height="56" rx="6" fill="none" stroke="#8a5a00" stroke-width="2"/>
+<text x="401.5" y="163" font-size="10" text-anchor="end" fill="#8a5a00">▲</text>
+<text x="347.25" y="182" font-size="15" text-anchor="middle" fill="#2b2f27" font-weight="600">WhatsApp API</text>
+</g>
+<g>
+<rect x="419.5" y="148" width="124.5" height="56" rx="6" fill="#faf8f2" stroke="#c9c0a6"/>
+<rect x="419.5" y="148" width="124.5" height="56" rx="6" fill="none" stroke="#8a5a00" stroke-width="2"/>
+<text x="536" y="163" font-size="10" text-anchor="end" fill="#8a5a00">▲</text>
+<text x="481.75" y="182" font-size="15" text-anchor="middle" fill="#2b2f27" font-weight="600">Tailwind</text>
+</g>
+<text x="16" y="226" font-size="14" font-weight="700" fill="#6b6a5c">● FERRAMENTAS</text>
+<g>
+<rect x="16" y="236" width="124.5" height="56" rx="6" fill="#faf8f2" stroke="#c9c0a6"/>
+<rect x="16" y="236" width="124.5" height="56" rx="6" fill="none" stroke="#6b6a5c" stroke-width="2"/>
+<text x="132.5" y="251" font-size="10" text-anchor="end" fill="#6b6a5c">●</text>
+<text x="78.25" y="270" font-size="15" text-anchor="middle" fill="#2b2f27" font-weight="600">Docker</text>
+</g>
+<g>
+<rect x="150.5" y="236" width="124.5" height="56" rx="6" fill="#faf8f2" stroke="#c9c0a6"/>
+<rect x="150.5" y="236" width="124.5" height="56" rx="6" fill="none" stroke="#6b6a5c" stroke-width="2"/>
+<text x="267" y="251" font-size="10" text-anchor="end" fill="#6b6a5c">●</text>
+<text x="212.75" y="270" font-size="13" text-anchor="middle" fill="#2b2f27" font-weight="600">GitHub Actions</text>
+</g>
+<g>
+<rect x="285" y="236" width="124.5" height="56" rx="6" fill="#faf8f2" stroke="#c9c0a6"/>
+<rect x="285" y="236" width="124.5" height="56" rx="6" fill="none" stroke="#6b6a5c" stroke-width="2"/>
+<text x="401.5" y="251" font-size="10" text-anchor="end" fill="#6b6a5c">●</text>
+<text x="347.25" y="270" font-size="13" text-anchor="middle" fill="#2b2f27" font-weight="600">agentes de IA</text>
+</g>
+<rect x="419.5" y="236" width="124.5" height="56" rx="6" fill="none" stroke="#c9c0a6" stroke-dasharray="4 4"/>
+</svg>

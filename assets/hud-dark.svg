@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 108" width="560" height="108" role="img" aria-label="STATUS: construindo o DentBot">
+<title>STATUS: construindo o DentBot</title>
+<style>
+text{font-family:ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace}
+.blink{animation:blink 1.4s steps(2) infinite}
+@keyframes blink{50%{opacity:.15}}
+.bar{opacity:.18;animation:bar 2.5s ease-in-out infinite}
+.b1{animation-delay:.15s}.b2{animation-delay:.3s}.b3{animation-delay:.45s}.b4{animation-delay:.6s}
+@keyframes bar{40%,60%{opacity:.9}}
+.scan{opacity:.07;animation:scan 5s linear infinite}
+@keyframes scan{from{transform:translateY(-18px)}to{transform:translateY(108px)}}
+</style>
+<rect width="560" height="108" rx="10" fill="#0b0f0c" stroke="#2a3a2c"/>
+<g fill="none" stroke="#9be564" stroke-width="2" opacity=".7">
+<path d="M10 22 V10 H22"/><path d="M538 10 H550 V22"/><path d="M10 86 V98 H22"/><path d="M538 98 H550 V86"/>
+</g>
+<text x="24" y="34" font-size="17"><tspan fill="#7d8c78">STATUS </tspan><tspan fill="#9be564">▸ </tspan><tspan fill="#d4dccb" font-weight="600">construindo o DentBot</tspan></text>
+<text x="24" y="60" font-size="17"><tspan fill="#7d8c78">BASE   </tspan><tspan fill="#9be564">▸ </tspan><tspan fill="#d4dccb" font-weight="600">Morph</tspan></text>
+<text x="24" y="86" font-size="17"><tspan fill="#7d8c78">REGIÃO </tspan><tspan fill="#9be564">▸ </tspan><tspan fill="#d4dccb" font-weight="600">Brasil</tspan></text>
+<circle class="blink" cx="416" cy="28" r="5" fill="#9be564"/>
+<text x="536" y="33" font-size="14" text-anchor="end" fill="#9be564" font-weight="600">SINAL ATIVO</text>
+<g transform="translate(426 56)">
+<rect class="bar b0" x="0" y="0" width="16" height="22" rx="2" fill="#9be564"/>
+<rect class="bar b1" x="22" y="0" width="16" height="22" rx="2" fill="#9be564"/>
+<rect class="bar b2" x="44" y="0" width="16" height="22" rx="2" fill="#9be564"/>
+<rect class="bar b3" x="66" y="0" width="16" height="22" rx="2" fill="#9be564"/>
+<rect class="bar b4" x="88" y="0" width="16" height="22" rx="2" fill="#9be564"/>
+</g>
+<rect class="scan" x="0" y="0" width="560" height="18" fill="#9be564"/>
+</svg>

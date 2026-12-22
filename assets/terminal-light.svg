@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 304" width="560" height="304" role="img" aria-label="whoami / ls missions / cat inventory.txt — felipe · dev full stack · sócio da Morph">
+<title>whoami / ls missions / cat inventory.txt — felipe · dev full stack · sócio da Morph</title>
+<style>
+text{font-family:ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace}
+.cursor{animation:cur 1s steps(2) infinite}
+@keyframes cur{50%{opacity:0}}
+</style>
+<defs><clipPath id="c0"><rect x="20" y="54" height="26" width="0"><animate attributeName="width" from="0" to="81" begin="0.60s" dur="0.50s" fill="freeze"/></rect></clipPath>
+<clipPath id="c1"><rect x="20" y="106" height="26" width="0"><animate attributeName="width" from="0" to="139" begin="2.03s" dur="0.84s" fill="freeze"/></rect></clipPath>
+<clipPath id="c2"><rect x="20" y="158" height="26" width="0"><animate attributeName="width" from="0" to="187" begin="3.80s" dur="1.19s" fill="freeze"/></rect></clipPath></defs>
+<rect width="560" height="304" rx="10" fill="#f4f1e8" stroke="#c9c0a6"/>
+<path d="M0 10 Q0 0 10 0 H550 Q560 0 560 10 V34 H0 Z" fill="#ebe6d6"/>
+<circle cx="20" cy="17" r="5" fill="#b42318"/><circle cx="38" cy="17" r="5" fill="#8a5a00"/><circle cx="56" cy="17" r="5" fill="#2f6b16"/>
+<text x="280" y="22" font-size="12" text-anchor="middle" fill="#6b6a5c">felipe@morph: ~</text>
+<text x="20" y="70" font-size="16" clip-path="url(#c0)"><tspan fill="#2f6b16" font-weight="700">$ </tspan><tspan fill="#2b2f27">whoami</tspan></text>
+<text x="20" y="96" font-size="16" xml:space="preserve" opacity="0"><tspan fill="#2b2f27">felipe · dev full stack · sócio da Morph</tspan><set attributeName="opacity" to="1" begin="1.35s" fill="freeze"/></text>
+<text x="20" y="122" font-size="16" clip-path="url(#c1)"><tspan fill="#2f6b16" font-weight="700">$ </tspan><tspan fill="#2b2f27">ls missions/</tspan></text>
+<text x="20" y="148" font-size="16" xml:space="preserve" opacity="0"><tspan fill="#8a5a00">dentbot/   portal-morph/   morph-factory/</tspan><set attributeName="opacity" to="1" begin="3.12s" fill="freeze"/></text>
+<text x="20" y="174" font-size="16" clip-path="url(#c2)"><tspan fill="#2f6b16" font-weight="700">$ </tspan><tspan fill="#2b2f27">cat inventory.txt</tspan></text>
+<text x="20" y="200" font-size="16" xml:space="preserve" opacity="0"><tspan x="20.0" fill="#2f6b16">◆</tspan><tspan x="39.2" fill="#6b6a5c">principal</tspan><tspan x="164.0" fill="#2b2f27">Next.js · TypeScript · PostgreSQL</tspan><set attributeName="opacity" to="1" begin="5.24s" fill="freeze"/></text>
+<text x="20" y="226" font-size="16" xml:space="preserve" opacity="0"><tspan x="20.0" fill="#8a5a00">▲</tspan><tspan x="39.2" fill="#6b6a5c">equipamento</tspan><tspan x="164.0" fill="#2b2f27">React · n8n · WhatsApp API · Tailwind</tspan><set attributeName="opacity" to="1" begin="5.42s" fill="freeze"/></text>
+<text x="20" y="252" font-size="16" xml:space="preserve" opacity="0"><tspan x="20.0" fill="#6b6a5c">●</tspan><tspan x="39.2" fill="#6b6a5c">ferramentas</tspan><tspan x="164.0" fill="#2b2f27">Docker · GitHub Actions · agentes de IA</tspan><set attributeName="opacity" to="1" begin="5.60s" fill="freeze"/></text>
+<g opacity="0"><set attributeName="opacity" to="1" begin="6.28s" fill="freeze"/><text x="20" y="278" font-size="16" fill="#2f6b16" font-weight="700">$</text><rect class="cursor" x="39.2" y="264" width="9.6" height="18" fill="#2f6b16"/></g>
+</svg>
